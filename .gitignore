@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+.env.*
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+
+# FastAPI / Uvicorn
+uvicorn.log
+
+# Database
+*.db
+postgres_data/
+pgdata/
+
+# Secrets
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Scraped / generated data
+data/
+datasets/
+cache/
+
+# PDFs / demos
+*.mp4
+*.mov
+
+# Misc
+*.tmp
